@@ -1,0 +1,7 @@
+INSERT INTO rezerwacje(data_rez, liczba_osob, nr_stolika, telefon) VALUES ("2017-07-04", "4", "1", 111222333);
+
+SELECT nazwa, cena FROM dania WHERE typ = 2
+
+SELECT nazwa FROM dania WHERE cena < 15
+
+UPDATE pracownicy SET stanowisko = 4 WHERE stanowisko = 3;
